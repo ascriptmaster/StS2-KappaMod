@@ -1,0 +1,24 @@
+# Godot-specific ignores
+.godot/
+.import/
+export.cfg
+bin/
+obj/
+.generated/
+*.uid
+*.import
+
+# NuGet packages
+packages/
+
+# Build output
+bin/
+obj/
+
+# IDE
+.idea/
+.vs/
+*.user
+
+riderModule.iml
+/_ReSharper.Caches/
